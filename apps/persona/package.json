@@ -10,8 +10,8 @@
     "format": "prettier --ignore-path ../../.gitignore --write ."
   },
   "devDependencies": {
-    "@fontsource-variable/archivo": "^5.3.0",
-    "@fontsource/michroma": "^5.3.0",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@iconify-json/logos": "^1.2.21",
     "@iconify-json/mdi": "^1.2.3",
@@ -22,10 +22,10 @@
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
     "@types/eslint": "^9.6.1",
-    "bits-ui": "^2.23.0",
+    "bits-ui": "^2.24.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "eslint-config-turbo": "^2.11.13",
+    "eslint-config-turbo": "^2.11.14",
     "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
