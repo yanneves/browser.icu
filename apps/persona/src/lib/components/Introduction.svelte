@@ -1,6 +1,6 @@
 <script>
-  import CheckIcon from "$lib/components/CheckIcon.svelte";
-  import Container from "$lib/components/Container.svelte";
+  import CheckIcon from "#lib/components/CheckIcon.svelte";
+  import Container from "#lib/components/Container.svelte";
 </script>
 
 <section id="introduction" aria-label="Introduction" class=" py-16 sm:pb-20">

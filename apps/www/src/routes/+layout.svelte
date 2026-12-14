@@ -1,7 +1,7 @@
 <script>
   import "../app.css";
-  import { browser } from "$app/environment";
-  import { PUBLIC_FATHOM_KEY } from "$env/static/public";
+  import { browser } from "$app/env";
+  import { PUBLIC_FATHOM_KEY } from "$app/env/public";
   import "@fontsource-variable/inter";
   import "@fontsource-variable/jetbrains-mono";
   import "@fontsource/michroma";

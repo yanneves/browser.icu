@@ -1,5 +1,5 @@
 import { error } from "@sveltejs/kit";
-import database from "$lib/server/database";
+import database from "#lib/server/database.js";
 
 /** @type {import('./$types').PageServerLoad} */
 export const load = async ({ params, cookies }) => {
@@ -12,7 +12,7 @@ export const load = async ({ params, cookies }) => {
   }
 
   try {
-    const sql = database();
+    const sql = await database();
     const data = await sql`
       SELECT *
       FROM replays

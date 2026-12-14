@@ -50,14 +50,14 @@
           <span class="icon-[tabler--brand-github] size-8"></span>
         </a>
         <a
-          href={resolve("/twitter")}
+          href={resolve("twitter")}
           aria-label="X (Twitter)"
           class="text-foreground hover:text-primary transition-colors"
         >
           <span class="icon-[tabler--brand-x] size-8"></span>
         </a>
         <a
-          href={resolve("/discord")}
+          href={resolve("discord")}
           aria-label="Discord"
           class="text-foreground hover:text-primary transition-colors"
         >
@@ -71,7 +71,7 @@
       class="text-foreground-alt flex flex-col items-start gap-2.5 text-sm"
     >
       <a
-        href={resolve("/tokenomics")}
+        href={resolve("tokenomics")}
         class="hover:text-foreground transition-colors"
       >
         Tokenomics

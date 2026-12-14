@@ -1,8 +1,8 @@
 <script>
-  import agent from "$lib/agent.svelte.js";
-  import account from "$lib/stores/account.svelte.js";
-  import browser from "$lib/stores/browser.svelte.js";
-  import feed from "$lib/stores/feed.svelte.js";
+  import agent from "#lib/agent.svelte.js";
+  import account from "#lib/stores/account.svelte.js";
+  import browser from "#lib/stores/browser.svelte.js";
+  import feed from "#lib/stores/feed.svelte.js";
   import { onMount } from "svelte";
   import { fade } from "svelte/transition";
 

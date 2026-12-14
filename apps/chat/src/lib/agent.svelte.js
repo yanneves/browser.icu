@@ -1,4 +1,4 @@
-import { PUBLIC_WS_ENDPOINT } from "$env/static/public";
+import { PUBLIC_WS_ENDPOINT } from "$app/env/public";
 import { WebSocket } from "partysocket";
 import account from "./stores/account.svelte.js";
 import browser from "./stores/browser.svelte.js";

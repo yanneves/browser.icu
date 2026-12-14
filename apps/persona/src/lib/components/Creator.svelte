@@ -1,6 +1,6 @@
 <script>
-  import GridPattern from "$lib/components/GridPattern.svelte";
-  import SectionHeading from "$lib/components/SectionHeading.svelte";
+  import GridPattern from "#lib/components/GridPattern.svelte";
+  import SectionHeading from "#lib/components/SectionHeading.svelte";
   import CornerBracket from "./ui/CornerBracket.svelte";
 </script>
 
@@ -21,7 +21,7 @@
       >
         <enhanced:img
           class="absolute inset-0 h-full w-full object-cover"
-          src="$lib/images/avatars/author.png"
+          src="#lib/images/avatars/author.png"
           alt="Creator bio"
           sizes="(min-width: 1024px) 18rem, (min-width: 768px) 16rem, 11rem"
         />

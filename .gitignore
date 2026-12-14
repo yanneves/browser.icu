@@ -153,3 +153,6 @@ package
 .turbo
 
 # End of https://www.toptal.com/developers/gitignore/api/node,turbo,svelte
+
+# Wrangler's local state, written by adapter-cloudflare's platform proxy in dev
+.wrangler

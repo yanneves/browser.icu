@@ -1,5 +1,5 @@
 import { error } from "@sveltejs/kit";
-import database from "$lib/server/database";
+import database from "#lib/server/database.js";
 
 /** @type {import('./$types').RequestHandler} */
 export async function GET({ cookies }) {
@@ -10,7 +10,7 @@ export async function GET({ cookies }) {
   }
 
   try {
-    const sql = database();
+    const sql = await database();
     const data = await sql`
       SELECT *
       FROM replays
@@ -40,7 +40,7 @@ export async function PUT({ cookies, request }) {
   const body = await request.json();
 
   try {
-    const sql = database();
+    const sql = await database();
 
     await sql`
       UPDATE replays

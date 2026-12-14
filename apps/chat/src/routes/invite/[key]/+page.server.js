@@ -1,5 +1,5 @@
 import { error, redirect } from "@sveltejs/kit";
-import database from "$lib/server/database";
+import database from "#lib/server/database.js";
 import { v7 as uuidv7 } from "uuid";
 
 /** @type {import('./$types').PageServerLoad} */
@@ -13,7 +13,7 @@ export const load = async ({ params, cookies }) => {
   }
 
   // Connect database and begin transaction
-  const sql = database();
+  const sql = await database();
 
   const account = await sql.begin(async (sql) => {
     let data;
