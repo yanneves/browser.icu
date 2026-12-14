@@ -1,5 +1,5 @@
 <script>
-  import account from "$lib/stores/account.svelte.js";
+  import account from "#lib/stores/account.svelte.js";
   import { fade } from "svelte/transition";
 
   const { data } = $props();

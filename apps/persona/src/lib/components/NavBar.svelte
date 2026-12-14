@@ -1,5 +1,5 @@
 <script>
-  import { browser } from "$app/environment";
+  import { browser } from "$app/env";
   import { onMount } from "svelte";
   import { slide } from "svelte/transition";
 
@@ -83,7 +83,7 @@
             stroke-linejoin="round"
             stroke-width="2"
             d={open ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"}
-          />
+          ></path>
         </svg>
       </button>
     </div>

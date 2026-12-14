@@ -29,5 +29,10 @@
   "packageManager": "npm@11.12.1",
   "devDependencies": {
     "turbo": "^2.11.14"
+  },
+  "overrides": {
+    "runed": {
+      "@sveltejs/kit": "^3.0.0"
+    }
   }
 }

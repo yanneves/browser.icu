@@ -12,7 +12,9 @@
     browserOpen = !browserOpen;
   }
 
-  afterNavigate(async () => {
+  afterNavigate(async ({ shallow, type }) => {
+    if (shallow && type === "goto") return;
+
     render = null;
     events = [];
 

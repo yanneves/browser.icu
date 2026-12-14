@@ -1,7 +1,7 @@
 <script>
+  import Footer from "#lib/components/organisms/Footer.svelte";
+  import SiteHeader from "#lib/components/organisms/SiteHeader.svelte";
   import { resolve } from "$app/paths";
-  import Footer from "$lib/components/organisms/Footer.svelte";
-  import SiteHeader from "$lib/components/organisms/SiteHeader.svelte";
 </script>
 
 <SiteHeader />

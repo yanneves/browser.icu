@@ -1,11 +1,11 @@
 <script>
-  import Container from "$lib/components/Container.svelte";
-  import SectionHeading from "$lib/components/SectionHeading.svelte";
-  import image_amelia from "$lib/images/avatars/persona/amelia.png?enhanced&w=124";
-  import image_javier from "$lib/images/avatars/persona/javier.png?enhanced&w=124";
-  import image_jordan from "$lib/images/avatars/persona/jordan.png?enhanced&w=124";
-  import image_kirsten from "$lib/images/avatars/persona/kirsten.png?enhanced&w=124";
-  import image_ravi from "$lib/images/avatars/persona/ravi.png?enhanced&w=124";
+  import Container from "#lib/components/Container.svelte";
+  import SectionHeading from "#lib/components/SectionHeading.svelte";
+  import image_amelia from "#lib/images/avatars/persona/amelia.png?enhanced&w=124";
+  import image_javier from "#lib/images/avatars/persona/javier.png?enhanced&w=124";
+  import image_jordan from "#lib/images/avatars/persona/jordan.png?enhanced&w=124";
+  import image_kirsten from "#lib/images/avatars/persona/kirsten.png?enhanced&w=124";
+  import image_ravi from "#lib/images/avatars/persona/ravi.png?enhanced&w=124";
   import AvatarDotsBackground from "./AvatarDotsBackground.svelte";
 
   const contents = [

@@ -1,5 +1,5 @@
 <script>
-  import trackEvent from "$lib/utils/trackEvent";
+  import trackEvent from "#lib/utils/trackEvent.js";
   import Button from "../lib/components/atoms/Button.svelte";
   import Footer from "../lib/components/organisms/Footer.svelte";
   import SiteHeader from "../lib/components/organisms/SiteHeader.svelte";

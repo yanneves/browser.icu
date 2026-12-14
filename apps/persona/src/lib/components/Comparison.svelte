@@ -1,6 +1,6 @@
 <script>
-  import Container from "$lib/components/Container.svelte";
-  import SectionHeading from "$lib/components/SectionHeading.svelte";
+  import Container from "#lib/components/Container.svelte";
+  import SectionHeading from "#lib/components/SectionHeading.svelte";
   import ComparisonChats from "./ui/ComparisonChats.svelte";
 </script>
 

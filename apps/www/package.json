@@ -18,8 +18,8 @@
     "@iconify-json/lucide": "^1.2.165",
     "@iconify-json/tabler": "^1.2.50",
     "@iconify/tailwind4": "^1.2.3",
-    "@sveltejs/adapter-cloudflare": "^7.2.9",
-    "@sveltejs/kit": "^2.70.3",
+    "@sveltejs/adapter-cloudflare": "^9.1.0",
+    "@sveltejs/kit": "^3.0.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
@@ -40,5 +40,9 @@
   },
   "engines": {
     "node": "26.x"
+  },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
   }
 }

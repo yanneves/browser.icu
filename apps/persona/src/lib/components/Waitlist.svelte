@@ -1,6 +1,6 @@
 <script>
-  import Container from "$lib/components/Container.svelte";
-  import Pattern from "$lib/components/Pattern.svelte";
+  import Container from "#lib/components/Container.svelte";
+  import Pattern from "#lib/components/Pattern.svelte";
 </script>
 
 <section

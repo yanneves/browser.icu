@@ -1,8 +1,8 @@
 <script>
   import "@ambientcss/css";
+  import Shell from "#lib/components/Shell.svelte";
   import { resolve } from "$app/paths";
   import { page } from "$app/state";
-  import Shell from "$lib/components/Shell.svelte";
   import { SvelteSet } from "svelte/reactivity";
   import { slide } from "svelte/transition";
 

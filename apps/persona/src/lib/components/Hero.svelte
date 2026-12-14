@@ -1,6 +1,6 @@
 <script>
-  import Button from "$lib/components/Button.svelte";
-  import GridPattern from "$lib/components/GridPattern.svelte";
+  import Button from "#lib/components/Button.svelte";
+  import GridPattern from "#lib/components/GridPattern.svelte";
 </script>
 
 <header
@@ -11,7 +11,7 @@
       <GridPattern />
     </span>
     <enhanced:img
-      src="$lib/images/avatars/persona.png?w=400"
+      src="#lib/images/avatars/persona.png?w=400"
       alt="Our first persona Curie"
       class="curie absolute right-0 bottom-0 max-w-screen"
     />
