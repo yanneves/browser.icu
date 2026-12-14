@@ -20,6 +20,6 @@ export default [
     },
   },
   {
-    ignores: [".svelte-kit/"],
+    ignores: [".svelte-kit/", ".cloudflare/"],
   },
 ];
