@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.65.1
+FROM mcr.microsoft.com/playwright:v1.66.0
 LABEL description="Playwright Server Container"
 
 # ==============================================================================
