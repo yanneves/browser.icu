@@ -156,3 +156,6 @@ package
 
 # Wrangler's local state, written by adapter-cloudflare's platform proxy in dev
 .wrangler
+
+# Cloudflare CLI build output, generated types and local state (adapter-cloudflare 10+)
+.cloudflare
