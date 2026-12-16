@@ -154,8 +154,9 @@ package
 
 # End of https://www.toptal.com/developers/gitignore/api/node,turbo,svelte
 
-# Wrangler's local state, written by adapter-cloudflare's platform proxy in dev
+# Wrangler's local state, written in dev by adapter-cloudflare 9 and earlier
 .wrangler
 
-# Cloudflare CLI build output, generated types and local state (adapter-cloudflare 10+)
+# Cloudflare CLI build output (output/), local dev state (state/) and generated
+# binding types (types/), written by adapter-cloudflare 10+
 .cloudflare
