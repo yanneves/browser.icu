@@ -28,7 +28,7 @@
   },
   "packageManager": "npm@11.12.1",
   "devDependencies": {
-    "turbo": "^2.11.14"
+    "turbo": "^2.11.17"
   },
   "overrides": {
     "runed": {
