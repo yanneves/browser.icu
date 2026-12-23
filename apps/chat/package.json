@@ -21,7 +21,7 @@
     "@iconify-json/material-symbols": "^1.2.103",
     "@iconify-json/svg-spinners": "^1.2.4",
     "@iconify/tailwind": "^1.2.0",
-    "@sveltejs/adapter-cloudflare": "^10.0.1",
+    "@sveltejs/adapter-cloudflare": "^10.1.0",
     "@sveltejs/kit": "^3.0.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/forms": "^0.5.11",

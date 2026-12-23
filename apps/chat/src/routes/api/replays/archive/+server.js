@@ -10,7 +10,7 @@ export async function GET({ cookies }) {
   }
 
   try {
-    const sql = await database();
+    const sql = database();
     const data = await sql`
       SELECT *
       FROM replays
@@ -40,7 +40,7 @@ export async function PUT({ cookies, request }) {
   const body = await request.json();
 
   try {
-    const sql = await database();
+    const sql = database();
 
     await sql`
       UPDATE replays

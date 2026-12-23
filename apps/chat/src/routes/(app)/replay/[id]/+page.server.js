@@ -12,7 +12,7 @@ export const load = async ({ params, cookies }) => {
   }
 
   try {
-    const sql = await database();
+    const sql = database();
     const data = await sql`
       SELECT *
       FROM replays

@@ -11,7 +11,7 @@ export const load = async ({ cookies }) => {
 
   let balance = 0;
   try {
-    const sql = await database();
+    const sql = database();
     const data = await sql`
       SELECT balance
       FROM accounts
