@@ -12,13 +12,13 @@
     "start": "tsx ."
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.22.0",
-    "@aws-sdk/client-s3": "^3.1193.0",
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@aws-sdk/client-s3": "^3.1194.0",
     "pg": "^8.23.1",
     "playwright": "^1.66.1",
     "tsx": "^4.23.16",
     "uuid": "^14.0.3",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
