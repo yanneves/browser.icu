@@ -3,7 +3,7 @@ import database from "#lib/server/database.js";
 
 async function getRender(session, id) {
   try {
-    const sql = await database();
+    const sql = database();
     const data = await sql`
       SELECT re.payload
       FROM replays_events re
@@ -24,7 +24,7 @@ async function getRender(session, id) {
 
 async function getEvents(session, id) {
   try {
-    const sql = await database();
+    const sql = database();
 
     const data = await sql`
       SELECT re.id, re.type, re.payload

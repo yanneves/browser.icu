@@ -14,9 +14,9 @@ export default defineConfig(({ command, isPreview }) => ({
       command === "serve" && !isPreview
         ? [
             // `vite dev` runs server code in Node, but the adapter resolves
-            // `postgres` to its Workers build, which imports `cloudflare:sockets`.
+            // `postgres` to its Workers build. In Node, the adapter's stand-in
+            // for `cloudflare:sockets` throws as soon as a connection opens.
             // Use the Node build in dev only; builds keep the Workers build.
-            // See https://github.com/sveltejs/kit/issues/17528
             {
               find: /^postgres$/,
               replacement: fileURLToPath(import.meta.resolve("postgres")),

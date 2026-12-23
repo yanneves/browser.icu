@@ -13,7 +13,7 @@ export const load = async ({ params, cookies }) => {
   }
 
   // Connect database and begin transaction
-  const sql = await database();
+  const sql = database();
 
   const account = await sql.begin(async (sql) => {
     let data;

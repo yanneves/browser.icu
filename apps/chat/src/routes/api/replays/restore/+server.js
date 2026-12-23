@@ -13,7 +13,7 @@ export async function PUT({ cookies, request }) {
   const body = await request.json();
 
   try {
-    const sql = await database();
+    const sql = database();
 
     await sql`
       UPDATE replays
