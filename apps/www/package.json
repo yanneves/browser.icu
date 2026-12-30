@@ -12,7 +12,7 @@
   "devDependencies": {
     "@fontsource-variable/inter": "^6.0.1",
     "@fontsource-variable/jetbrains-mono": "^6.0.1",
-    "@fontsource-variable/syne": "^5.3.1",
+    "@fontsource-variable/syne": "^6.0.0",
     "@fontsource/michroma": "^5.3.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@iconify-json/lucide": "^1.2.169",
