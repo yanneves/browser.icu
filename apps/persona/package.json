@@ -22,7 +22,7 @@
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/eslint": "^9.6.1",
-    "bits-ui": "^2.24.3",
+    "bits-ui": "^2.24.4",
     "cf": "^1.4.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",

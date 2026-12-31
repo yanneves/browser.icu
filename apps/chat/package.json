@@ -17,7 +17,7 @@
     "@ambientcss/css": "^4.2.3",
     "@fontsource-variable/inter": "^6.0.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@iconify-json/lucide": "^1.2.169",
+    "@iconify-json/lucide": "^1.2.170",
     "@iconify-json/material-symbols": "^1.2.103",
     "@iconify-json/svg-spinners": "^1.2.4",
     "@iconify/tailwind": "^1.2.0",
